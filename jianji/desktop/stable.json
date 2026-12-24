@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "app": "jianji",
+  "artifact": "desktop",
+  "channel": "stable",
+  "sequence": 12,
+  "published_at": "2026-12-24T01:09:00Z",
+  "release": {
+    "version": "1.5.0-beta.12",
+    "notes_url": "https://github.com/zhong228/jianji.PDF/releases/tag/v1.5.0-beta.12",
+    "rollout_percent": 100,
+    "distributions": [
+      {
+        "kind": "direct"
+      }
+    ],
+    "targets": {
+      "windows-x64-setup": {
+        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.12/jianji-setup-1.5.0-beta.12-windows-x64.exe",
+        "size": 66219008,
+        "sha256": "9ef0651aca98e0512c17eb54313791eb60c40a07495dd66549366dae6c47bf26"
+      },
+      "windows-x64-portable": {
+        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.12/jianji-1.5.0-beta.12-windows-x64-portable.exe",
+        "size": 137872384,
+        "sha256": "9edcfe3d65987ab1ff692edb0eb19e3fc71055240cf8fefb5e9fa1b7123c3e55"
+      }
+    }
+  }
+}
