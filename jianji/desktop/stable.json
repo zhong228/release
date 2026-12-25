@@ -3,11 +3,11 @@
   "app": "jianji",
   "artifact": "desktop",
   "channel": "stable",
-  "sequence": 14,
-  "published_at": "2026-12-24T04:52:45Z",
+  "sequence": 15,
+  "published_at": "2026-12-25T00:54:53Z",
   "release": {
-    "version": "1.5.0-beta.14",
-    "notes_url": "https://github.com/zhong228/jianji.PDF/releases/tag/v1.5.0-beta.14",
+    "version": "1.5.0-beta.15",
+    "notes_url": "https://github.com/zhong228/jianji.PDF/releases/tag/v1.5.0-beta.15",
     "rollout_percent": 100,
     "distributions": [
       {
@@ -16,14 +16,14 @@
     ],
     "targets": {
       "windows-x64-setup": {
-        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.14/jianji-setup-1.5.0-beta.14-windows-x64.exe",
-        "size": 66265088,
-        "sha256": "d2a1ad34fd64be38dda393ce1af240441e6ea8618fd778edd251d6cc4f6e528e"
+        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.15/jianji-setup-1.5.0-beta.15-windows-x64.exe",
+        "size": 66237952,
+        "sha256": "8878002503de03940cd39738267afab597ffdae0c6d4071d041e753c143deacd"
       },
       "windows-x64-portable": {
-        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.14/jianji-1.5.0-beta.14-windows-x64-portable.exe",
-        "size": 138097152,
-        "sha256": "4d2f31e82e94fda9ddc050b107a30a1ff3c073974f675cb4b3acd3b660546fe7"
+        "url": "https://github.com/zhong228/jianji.PDF/releases/download/v1.5.0-beta.15/jianji-1.5.0-beta.15-windows-x64-portable.exe",
+        "size": 137990144,
+        "sha256": "21757077f595918e4ed83be6779721adb2be12030c6a72e828396e72b3fb7a05"
       }
     }
   }
